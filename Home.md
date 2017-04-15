@@ -1,0 +1,4 @@
+Welcome to the Paper-Reading wiki!
+在github上面创建一个新的Repository；这个Repository可以用于放与笔记相关的资料以及代码
+进入创建的Repository，点击右边的Wiki，点击create the first page，创建第一个Wiki页面，每一个Wiki页面就是我们用于记录笔记的MD文件；在后续需要添加新笔记时，只需要在Wiki页面右上方点击添加page
+使用git clone指令，克隆Repository和Wiki到本地，这样以后可以先本地修改，然后在Push到github上面去
